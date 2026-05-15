@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Для тебя, Оксана 💖</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💖%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<div id="hearts-bg" aria-hidden="true"></div>
+
+<section id="intro" class="screen active">
+  <div class="intro-content">
+    <div class="floating-heart">💖</div>
+    <h1>Привет, Пуся</h1>
+    <p class="subtitle">Я приготовил для тебя кое-что...</p>
+    <p class="hint">100 причин, почему я тебя люблю.<br>Каждую нужно открыть. Готова?</p>
+    <button id="start-btn" class="big-btn">Поехали ✨</button>
+    <p class="tiny-hint">(на телефоне тоже работает 📱)</p>
+  </div>
+</section>
+
+<section id="game" class="screen">
+  <div class="progress-container">
+    <div class="progress-text">
+      <span><span id="current-reason">1</span> / 100</span>
+      <span class="hearts-collected">💖 <span id="hearts-count">0</span></span>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </div>
+
+  <div class="card-container">
+    <div class="reason-card" id="reason-card">
+      <div class="reason-number" id="reason-number">Причина №1</div>
+      <div class="reason-text" id="reason-text"></div>
+      <div class="interaction-zone" id="interaction-zone"></div>
+    </div>
+  </div>
+</section>
+
+<section id="milestone" class="screen">
+  <div class="milestone-content">
+    <div class="big-heart">💖</div>
+    <h2 id="milestone-title"></h2>
+    <p id="milestone-text"></p>
+    <button id="milestone-continue" class="big-btn">Дальше 🌸</button>
+  </div>
+</section>
+
+<section id="finale" class="screen">
+  <div class="finale-content">
+    <div class="finale-hearts">💖💕💗</div>
+    <h1 class="finale-title">Ты — моя любовь</h1>
+    <p class="finale-text">
+      Это все 100 причин. Но на самом деле их в миллион раз больше —
+      просто 100 удобнее считать. 😊
+    </p>
+    <p class="finale-text">
+      Я люблю тебя. Каждый день. Без условий. Навсегда.
+    </p>
+    <p class="finale-signature">Твой, и только твой ✨</p>
+    <button id="show-all-btn" class="big-btn">Посмотреть все 100 причин</button>
+    <div id="all-reasons-list" class="all-reasons-list"></div>
+  </div>
+</section>
+
+<canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+<script src="reasons.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
